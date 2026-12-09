@@ -154,6 +154,8 @@
           <a class="download-option download-option-primary download-link"
              href="downloads/heroes-duel-3.6.0.exe"
              download
+             data-segmented-download
+             data-size="102502877"
              data-download="安装版">
             <span class="download-badge">推荐</span>
             <span class="download-icon">
@@ -166,6 +168,20 @@
             </span>
             <span class="download-arrow">↗</span>
           </a>
+
+          <div id="segmentedDownloadPanel" class="segmented-download-panel"
+               aria-live="polite" hidden>
+            <div class="segmented-download-head">
+              <strong id="segmentedDownloadTitle">正在分段下载</strong>
+              <button id="segmentedDownloadCancel" type="button">取消</button>
+            </div>
+            <div class="segmented-download-track">
+              <span id="segmentedDownloadBar"></span>
+            </div>
+            <div id="segmentedDownloadStatus" class="segmented-download-status">
+              准备连接…
+            </div>
+          </div>
 
           <div class="download-note">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3.5 20h17L12 3Zm0 6v5m0 3v.1"/></svg>

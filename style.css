@@ -892,6 +892,66 @@ main {
   transition: color 180ms ease, transform 180ms ease;
 }
 
+.segmented-download-panel {
+  margin-top: 12px;
+  padding: 13px 14px;
+  border: 1px solid rgba(246, 196, 83, 0.24);
+  border-radius: 9px;
+  background: rgba(246, 196, 83, 0.045);
+}
+
+.segmented-download-panel[hidden] {
+  display: none;
+}
+
+.segmented-download-panel.is-error {
+  border-color: rgba(255, 113, 104, 0.34);
+  background: rgba(255, 113, 104, 0.055);
+}
+
+.segmented-download-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--muted-bright);
+  font-size: 11px;
+}
+
+.segmented-download-head button {
+  padding: 4px 9px;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+.segmented-download-track {
+  height: 8px;
+  margin-top: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.segmented-download-track span {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--accent), #ffe39a);
+  transition: width 120ms linear;
+}
+
+.segmented-download-status {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
 .download-option:hover .download-arrow,
 .download-option:focus-visible .download-arrow {
   color: var(--accent);
