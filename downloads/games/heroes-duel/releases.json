@@ -5,6 +5,25 @@
   "channels": {
     "stable": [
       {
+        "version": "3.9.0",
+        "releasedAt": "2026-12-15T12:57:15.656Z",
+        "runtime": "bundled",
+        "package": {
+          "url": "game-3.9.0.zip",
+          "size": 804885,
+          "sha256": "67C8E35A76B25EF797DD87DA6F41F7872644AA5A235E1295C2F955E32034696F",
+          "format": "zip",
+          "entry": "."
+        },
+        "minLauncherVersion": "1.0.0",
+        "saveSchema": 1,
+        "releaseNotes": [
+          "异变轮战支持平台热身、5 秒准备、分组返回和延迟 AI 结算",
+          "乱斗和异变轮战支持人物编号与强锁",
+          "设备间监控和配电系统支持全部局域网模式"
+        ]
+      },
+      {
         "version": "3.8.3",
         "releasedAt": "2026-12-15T11:41:02.590Z",
         "runtime": "bundled",
