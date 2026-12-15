@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "gameId": "heroes-duel",
+  "defaultChannel": "stable",
+  "channels": {
+    "stable": [
+      {
+        "version": "3.8.3",
+        "releasedAt": "2026-12-15T11:41:02.590Z",
+        "runtime": "bundled",
+        "package": {
+          "url": "game-3.8.3.zip",
+          "size": 803779,
+          "sha256": "6B4E9C5228F227FF586448F4BD52F2C9F09704DCD503D11B55B480594D655819",
+          "format": "zip",
+          "entry": "."
+        },
+        "minLauncherVersion": "1.0.0",
+        "saveSchema": 1,
+        "releaseNotes": [
+          "新增局域网异变轮战模式",
+          "支持玩家与 AI 对战、轮空和能量淘汰规则"
+        ]
+      }
+    ]
+  }
+}
