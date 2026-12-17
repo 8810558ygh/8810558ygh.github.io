@@ -5,6 +5,26 @@
   "channels": {
     "stable": [
       {
+        "version": "3.9.1",
+        "releasedAt": "2026-12-17T05:44:16.844Z",
+        "runtime": "bundled",
+        "package": {
+          "url": "game-3.9.1.zip",
+          "size": 812822,
+          "sha256": "6AA0F5B3021B48C05D587BF2A7B3326358BA90E24341DC3794E2DBB836B0EA8F",
+          "format": "zip",
+          "entry": "."
+        },
+        "minLauncherVersion": "1.0.0",
+        "saveSchema": 1,
+        "releaseNotes": [
+          "新增写轮眼闪光幻术，敌人位置冻结并在最后 1 秒睁眼揭示",
+          "异变轮战集结平台改为正方形并保留跨轮位置，平台支持近战与投掷物、逐轮补充",
+          "修复异变轮战顶部轮次显示与准备阶段提示",
+          "团队、乱斗和异变轮战人物编号改为从 0 开始"
+        ]
+      },
+      {
         "version": "3.9.0",
         "releasedAt": "2026-12-15T12:57:15.656Z",
         "runtime": "bundled",
@@ -21,24 +41,6 @@
           "异变轮战支持平台热身、5 秒准备、分组返回和延迟 AI 结算",
           "乱斗和异变轮战支持人物编号与强锁",
           "设备间监控和配电系统支持全部局域网模式"
-        ]
-      },
-      {
-        "version": "3.8.3",
-        "releasedAt": "2026-12-15T11:41:02.590Z",
-        "runtime": "bundled",
-        "package": {
-          "url": "game-3.8.3.zip",
-          "size": 803779,
-          "sha256": "6B4E9C5228F227FF586448F4BD52F2C9F09704DCD503D11B55B480594D655819",
-          "format": "zip",
-          "entry": "."
-        },
-        "minLauncherVersion": "1.0.0",
-        "saveSchema": 1,
-        "releaseNotes": [
-          "新增局域网异变轮战模式",
-          "支持玩家与 AI 对战、轮空和能量淘汰规则"
         ]
       }
     ]
