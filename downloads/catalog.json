@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1797486256849,
+  "catalogVersion": 1797516250172,
   "games": [
     {
       "id": "heroes-duel",
@@ -18,17 +18,19 @@
       "arch": "x64"
     }
   },
-  "generatedAt": "2026-12-17T05:44:16.849Z",
+  "generatedAt": "2026-12-17T14:04:10.172Z",
   "launcher": {
-    "version": "1.0.0",
-    "releasedAt": "2026-12-15T11:46:33.007Z",
+    "version": "1.0.1",
+    "releasedAt": "2026-12-17T14:04:10.172Z",
     "package": {
-      "url": "launcher/ygh-launcher-1.0.0-setup.exe",
-      "size": 102028453,
-      "sha256": "E2C38638706DA9A4908694C866DB58C861DD3C2F18997DC29FF60E4B6B2A1B8E"
+      "url": "launcher/ygh-launcher-1.0.1-setup.exe",
+      "size": 102032650,
+      "sha256": "FB416FF02D1215948BCDF678FBFDBEEF765073806AE5860BB5C64185AFA71748"
     },
     "releaseNotes": [
-      "支持多游戏目录、共享 Electron 运行时和游戏本体独立更新"
+      "全新 Steam 风格游戏库界面，支持搜索、筛选和游戏详情页",
+      "集中管理安装、更新、版本切换和下载任务",
+      "保留签名目录、共享 Electron 运行时和游戏本体独立更新"
     ]
   }
 }
