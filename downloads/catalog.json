@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1797608509845,
+  "catalogVersion": 1797608947009,
   "games": [
     {
       "id": "heroes-duel",
@@ -18,14 +18,14 @@
       "arch": "x64"
     }
   },
-  "generatedAt": "2026-12-18T15:41:49.845Z",
+  "generatedAt": "2026-12-18T15:49:07.009Z",
   "launcher": {
-    "version": "1.0.2",
-    "releasedAt": "2026-12-18T15:41:49.845Z",
+    "version": "1.0.3",
+    "releasedAt": "2026-12-18T15:49:07.010Z",
     "package": {
-      "url": "launcher/ygh-launcher-1.0.2-setup.exe",
-      "size": 102011117,
-      "sha256": "3CC5BA456004AE67D4027D095F9D615BCF206E65594D8035E398F8C0D3415AFC"
+      "url": "launcher/ygh-launcher-1.0.3-setup.exe",
+      "size": 102011261,
+      "sha256": "B92C147C3A4B3836174218BCBC134EAA997312F6B664DF531CA92A9A4F1419F2"
     },
     "releaseNotes": [
       "修复全屏时游戏详情卡片未随窗口扩展的问题",
