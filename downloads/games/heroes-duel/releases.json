@@ -5,6 +5,27 @@
   "channels": {
     "stable": [
       {
+        "version": "3.9.5",
+        "releasedAt": "2026-12-19T06:46:03.709Z",
+        "runtime": "bundled",
+        "package": {
+          "url": "game-3.9.5.zip",
+          "size": 837092,
+          "sha256": "ED5585296045995540013BBCC4EA7180ACD0BB72A5C5E8218ABCD5156B8A2F9A",
+          "format": "zip",
+          "entry": "."
+        },
+        "minLauncherVersion": "1.0.0",
+        "saveSchema": 1,
+        "releaseNotes": [
+          "异变轮战集结平台新增移动靶、篮球、跑酷、对决竞猜和轮战信息墙",
+          "进入每轮战斗地图时才补充投掷物，聚集平台和轮次切换保留剩余数量",
+          "修复从异变轮战切换到其他模式后顶部信息栏残留旧对手信息",
+          "修复AI能穿透烟雾看到并攻击烟雾后的敌人",
+          "异变轮战AI准备阶段可正常活动，并修复AI在墙角反复卡住的问题"
+        ]
+      },
+      {
         "version": "3.9.2",
         "releasedAt": "2026-12-17T15:25:13.331Z",
         "runtime": "bundled",
