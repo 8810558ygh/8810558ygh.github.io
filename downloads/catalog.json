@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1797608947009,
+  "catalogVersion": 1798091683850,
   "games": [
     {
       "id": "heroes-duel",
@@ -8,6 +8,14 @@
       "description": "为朋友之间准备的局域网射击游戏，包含团队作战、乱斗、异变轮战、生存模式、多张地图和电脑玩家。",
       "releases": "games/heroes-duel/releases.json",
       "dataDirectory": "双雄对决资料",
+      "dataLocation": "documents"
+    },
+    {
+      "id": "juanwangsha",
+      "name": "卷王杀",
+      "description": "支持本地 AI 与 Node 局域网多人对战的校园策略卡牌游戏。",
+      "releases": "games/juanwangsha/releases.json",
+      "dataDirectory": "卷王杀资料",
       "dataLocation": "documents"
     }
   ],
@@ -18,7 +26,7 @@
       "arch": "x64"
     }
   },
-  "generatedAt": "2026-12-18T15:49:07.009Z",
+  "generatedAt": "2026-12-24T05:54:43.908Z",
   "launcher": {
     "version": "1.0.3",
     "releasedAt": "2026-12-18T15:49:07.010Z",

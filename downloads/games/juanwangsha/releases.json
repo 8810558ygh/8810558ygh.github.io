@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "gameId": "juanwangsha",
+  "defaultChannel": "stable",
+  "channels": {
+    "stable": [
+      {
+        "version": "1.3.0",
+        "releasedAt": "2026-12-24T04:56:10.707Z",
+        "runtime": "bundled",
+        "package": {
+          "url": "game-1.3.0.zip",
+          "size": 2531178,
+          "sha256": "d868dcb21e3d2f08e60a3172b55f63e2acfc909ca95b102981b0a1309c1e3927",
+          "format": "zip",
+          "entry": "."
+        },
+        "minLauncherVersion": "1.0.3",
+        "saveSchema": 1,
+        "releaseNotes": [
+          "接入 ygh 启动器共享 Electron 运行时",
+          "支持 Node 局域网房间发现与手动 IP/端口加入",
+          "加入准备、重连、聊天、座位移动、踢人和权威状态同步",
+          "玩家资料保存到 GAME_DATA_DIR"
+        ]
+      }
+    ]
+  }
+}
