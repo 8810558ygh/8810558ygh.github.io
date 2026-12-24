@@ -5,6 +5,26 @@
   "channels": {
     "stable": [
       {
+        "version": "3.9.7",
+        "releasedAt": "2026-12-24T13:37:09.875Z",
+        "runtime": "bundled",
+        "package": {
+          "url": "game-3.9.7.zip",
+          "size": 863990,
+          "sha256": "59907B2E2F422F50EEEF923446BF2738BB8FDEDED8FA4EBF6261795EC5E7A563",
+          "format": "zip",
+          "entry": "."
+        },
+        "minLauncherVersion": "1.0.0",
+        "saveSchema": 1,
+        "releaseNotes": [
+          "异变轮战新增随机技能系统：再火一回、决斗通牒、化蝶，默认按 X 释放且每回合限用一次",
+          "决斗通牒可空放并无视墙体直线飞行 36 米，命中后进入独立平地决斗场",
+          "决斗场内三堵等宽墙在 3 秒后同步消失，壹决墙缝可供一人通过并与对手单墙居中对齐",
+          "异变轮战 AI 可使用对应技能，技能状态、复活提示和按键绑定已接入设置与 HUD"
+        ]
+      },
+      {
         "version": "3.9.6",
         "releasedAt": "2026-12-22T15:22:37.134Z",
         "runtime": "bundled",
