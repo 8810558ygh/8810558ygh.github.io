@@ -5,6 +5,26 @@
   "channels": {
     "stable": [
       {
+        "version": "3.9.9",
+        "releasedAt": "2026-12-25T10:55:54.718Z",
+        "runtime": "bundled",
+        "package": {
+          "url": "game-3.9.9.zip",
+          "size": 879793,
+          "sha256": "B85D4264BB781E5526DF8A2DFB901F852F379BE1D02A507B76B1AC087A44C0C6",
+          "format": "zip",
+          "entry": "."
+        },
+        "minLauncherVersion": "1.0.0",
+        "saveSchema": 1,
+        "releaseNotes": [
+          "修复淘汰后观战其他玩家时无法看到其技能 HUD、状态和实际技能效果的问题",
+          "炼狱与幽影的战术地图会显示当前处于自身视野且未被遮挡的敌人位置",
+          "沙漠地图的战术地图会显示全部滑索线路与端点",
+          "AI 视觉检测距离调整为 150 米，丢失视野后的记忆时间调整为 30 秒"
+        ]
+      },
+      {
         "version": "3.9.8",
         "releasedAt": "2026-12-25T06:13:00.261Z",
         "runtime": "bundled",
