@@ -5,6 +5,26 @@
   "channels": {
     "stable": [
       {
+        "version": "4.0.2",
+        "releasedAt": "2026-12-26T09:36:13.245Z",
+        "runtime": "bundled",
+        "package": {
+          "url": "game-4.0.2.zip",
+          "size": 920872,
+          "sha256": "ED9F5DB627B347B4389BF3651201F40ADB6197BEB428AB74149BDA1219864103",
+          "format": "zip",
+          "entry": "."
+        },
+        "minLauncherVersion": "1.0.0",
+        "saveSchema": 1,
+        "releaseNotes": [
+          "新增局域网团队、乱斗和异变轮战第一版自动回放，结算后自动生成并同步，无需手动下载",
+          "回放支持玩家与 AI 第一人称、自由镜头、时间轴、回合跳转、暂停及 0.5x、1x、2x、4x 速度",
+          "每台电脑自动保留最新 8 局回放并删除更旧文件",
+          "每局结算页、最近 8 局详细结算页右下角均可观看回放，左上角退出后返回原结算页面"
+        ]
+      },
+      {
         "version": "4.0.1",
         "releasedAt": "2026-12-26T06:36:15.651Z",
         "runtime": "bundled",
