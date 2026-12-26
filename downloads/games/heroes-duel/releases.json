@@ -5,6 +5,24 @@
   "channels": {
     "stable": [
       {
+        "version": "4.0.1",
+        "releasedAt": "2026-12-26T06:36:15.651Z",
+        "runtime": "bundled",
+        "package": {
+          "url": "game-4.0.1.zip",
+          "size": 905094,
+          "sha256": "440841986E1C775815480BD6B384F11895067EDD41F960D47961CD327CEBDFD7",
+          "format": "zip",
+          "entry": "."
+        },
+        "minLauncherVersion": "1.0.0",
+        "saveSchema": 1,
+        "releaseNotes": [
+          "战绩系统改为独立生涯累计与最近 8 场详细记录，显著减少本地战绩文件体积",
+          "旧版战绩首次启动时自动迁移，历史场次、胜负、击杀、死亡和伤害会累计写入生涯统计"
+        ]
+      },
+      {
         "version": "4.0.0",
         "releasedAt": "2026-12-25T13:13:35.985Z",
         "runtime": "bundled",
