@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1798277784986,
+  "catalogVersion": 1798348936378,
   "games": [
     {
       "id": "heroes-duel",
@@ -26,7 +26,7 @@
       "arch": "x64"
     }
   },
-  "generatedAt": "2026-12-26T09:36:24.986Z",
+  "generatedAt": "2026-12-27T05:22:16.378Z",
   "launcher": {
     "version": "1.0.3",
     "releasedAt": "2026-12-18T15:49:07.010Z",
