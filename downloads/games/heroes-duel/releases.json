@@ -5,6 +5,26 @@
   "channels": {
     "stable": [
       {
+        "version": "4.0.4",
+        "releasedAt": "2026-12-28T12:01:43.193Z",
+        "runtime": "bundled",
+        "package": {
+          "url": "game-4.0.4.zip",
+          "size": 939213,
+          "sha256": "3CB4B425759D302BCEC5889A8545E4AA74AA99F6DA11E6FF22153AF59165720B",
+          "format": "zip",
+          "entry": "."
+        },
+        "minLauncherVersion": "1.0.0",
+        "saveSchema": 1,
+        "releaseNotes": [
+          "回放特效改为持久对象更新，击杀播报按事件触发，消除持续播放和击杀时的重复对象创建与 DOM 重建卡顿",
+          "回放第一人称复用正式 HUD、小地图、狙击镜和开镜流程、提示文字、击杀 SVG 与加杀播报，并显示人物编号和明确的观战 ID",
+          "左下角观战 ID 改为抽屉列表，可自由选择玩家或自由视角；鼠标锁定后左键仍可循环切换目标",
+          "回放暂停、目标切换、移动和自由镜头升降全部接入按键设置，自由镜头默认保持 Shift 上升、Ctrl 下降；投掷物使用正式模型与真实路径"
+        ]
+      },
+      {
         "version": "4.0.3",
         "releasedAt": "2026-12-27T05:22:07.434Z",
         "runtime": "bundled",
